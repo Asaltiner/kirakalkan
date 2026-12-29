@@ -1,0 +1,100 @@
+[
+ {"id":"S1","maddeler":[
+  {"no": 1, "metin": "Depozito üç aylık kira bedeli tutarındadır ve kiracı adına açılacak vadeli tasarruf hesabına yatırılır.", "beklenen": "gecerli", "tbk": [342], "zor": false},
+  {"no": 2, "metin": "Yenilenen kira yılında kira bedeli, TÜFE on iki aylık ortalamalara göre değişim oranını geçmeyecek şekilde artırılır.", "beklenen": "gecerli", "tbk": [344], "zor": false},
+  {"no": 3, "metin": "Elektrik, su ve doğalgaz kullanım giderleri kiracı tarafından ödenir.", "beklenen": "gecerli", "tbk": [341], "zor": false},
+  {"no": 4, "metin": "Kira bedeli zamanında ödenmezse kiracı her geciken gün için aylık kiranın yüzde beşi oranında ceza öder.", "beklenen": "gecersiz", "tbk": [346], "zor": false},
+  {"no": 5, "metin": "Kiracı, kiraya verenin yazılı rızası olmadan konutu başkasına alt kiraya veremez.", "beklenen": "gecerli", "tbk": [322], "zor": false},
+  {"no": 6, "metin": "Kiracı, konutu özenle kullanmak ve komşulara gerekli saygıyı göstermekle yükümlüdür.", "beklenen": "gecerli", "tbk": [316], "zor": false},
+  {"no": 7, "metin": "Kiraya veren, sözleşme süresi bittiğinde hiçbir gerekçe göstermeden kiracıdan evi boşaltmasını isteyebilir.", "beklenen": "gecersiz", "tbk": [347], "zor": false},
+  {"no": 8, "metin": "Konutun olağan kullanımı için gerekli temizlik ve küçük bakım giderleri kiracıya aittir.", "beklenen": "gecerli", "tbk": [317], "zor": false}
+ ]},
+ {"id":"S2","maddeler":[
+  {"no": 1, "metin": "Kiracı, güvence olarak altı aylık kira bedelini nakit olarak kiraya verene elden teslim eder.", "beklenen": "gecersiz", "tbk": [342], "zor": false},
+  {"no": 2, "metin": "Kira bedeli her yıl yüzde yüz oranında artırılır.", "beklenen": "gecersiz", "tbk": [344], "zor": false},
+  {"no": 3, "metin": "Bir ayın kirası geç ödenirse, sözleşme sonuna kadar olan tüm kiralar muaccel hale gelir.", "beklenen": "gecersiz", "tbk": [346], "zor": false},
+  {"no": 4, "metin": "Sözleşme bir yıl sürelidir. Kiracı yenilemek istemiyorsa süre bitiminden en az on beş gün önce bildirimde bulunur.", "beklenen": "gecerli", "tbk": [347], "zor": false},
+  {"no": 5, "metin": "Sözleşmeye ilişkin fesih bildirimleri yazılı olarak yapılır.", "beklenen": "gecerli", "tbk": [348], "zor": false},
+  {"no": 6, "metin": "Kiracı, işbu sözleşme imzalandığı gün konutu bir yıl sonra kayıtsız şartsız boşaltacağını taahhüt eder.", "beklenen": "gecersiz", "tbk": [352], "zor": false},
+  {"no": 7, "metin": "Kiracı, kiraya verenin göstereceği şirketten hayat sigortası yaptırmadıkça bu sözleşme kurulmaz.", "beklenen": "gecersiz", "tbk": [340], "zor": false},
+  {"no": 8, "metin": "Apartman aidatı kapsamındaki ortak kullanım giderleri kiracı tarafından karşılanır.", "beklenen": "gecerli", "tbk": [341], "zor": false}
+ ]},
+ {"id":"S3","maddeler":[
+  {"no": 1, "metin": "Güvence bedeli iki aylık kira tutarındadır; banka hesabındaki bu para kiraya verenin rızası olmadan çekilemez.", "beklenen": "gecerli", "tbk": [342], "zor": false},
+  {"no": 2, "metin": "Yıllık artış oranı yüzde yirmidir; TÜFE on iki aylık ortalaması bu oranın altında kalırsa TÜFE ortalaması uygulanır.", "beklenen": "gecerli", "tbk": [344], "zor": false},
+  {"no": 3, "metin": "Kiracı her sözleşme yenilemesinde kira dışında bir aylık kira tutarında yenileme bedeli öder.", "beklenen": "gecersiz", "tbk": [346], "zor": false},
+  {"no": 4, "metin": "Kiraya veren dilediği zaman yazılı bildirimde bulunarak bir hafta içinde sözleşmeyi feshedebilir.", "beklenen": "gecersiz", "tbk": [347, 354], "zor": false},
+  {"no": 5, "metin": "Konutu satın alan yeni malik, kiracıyı satışın ertesi günü evden çıkarabilir.", "beklenen": "gecersiz", "tbk": [351], "zor": false},
+  {"no": 6, "metin": "Kiraya veren, konutu sözleşmede amaçlanan kullanıma elverişli durumda teslim eder.", "beklenen": "gecerli", "tbk": [301], "zor": false},
+  {"no": 7, "metin": "Konutta kiracının kusuru olmadan ortaya çıkan tesisat ve çatı arızalarının tüm onarım masrafı kiracıya aittir.", "beklenen": "gecersiz", "tbk": [301], "zor": false},
+  {"no": 8, "metin": "Kiracı, konutta yapılması gereken ve kendisinin gidermekle yükümlü olmadığı ayıpları gecikmeksizin kiraya verene bildirir.", "beklenen": "gecerli", "tbk": [318], "zor": false}
+ ]},
+ {"id":"S4","maddeler":[
+  {"no": 1, "metin": "Sözleşme süresi dolduğunda kiracı ayrıca bildirim yapmasa bile sözleşme kendiliğinden sona erer ve kiracı evi derhal boşaltır.", "beklenen": "gecersiz", "tbk": [347], "zor": false},
+  {"no": 2, "metin": "Yenileme döneminde kira, kiraya verenin belirleyeceği güncel emsal rayiç bedele yükseltilir ve kiracı bunu kabul etmiş sayılır.", "beklenen": "gecersiz", "tbk": [344], "zor": false},
+  {"no": 3, "metin": "Kiraya veren veya eşi konuta ihtiyaç duyarsa, kanundaki süre ve usule uyarak dava yoluyla sözleşmeyi sona erdirebilir.", "beklenen": "gecerli", "tbk": [350], "zor": false},
+  {"no": 4, "metin": "Kiracı depozito olarak verdiği parayı hiçbir koşulda geri isteyemez.", "beklenen": "gecersiz", "tbk": [342], "zor": false},
+  {"no": 5, "metin": "Aylık kira bedeli her ayın beşine kadar kiraya verenin banka hesabına yatırılır.", "beklenen": "gecerli", "tbk": [314], "zor": false},
+  {"no": 6, "metin": "Ödeme günü kaçırılırsa kiracı ayrıca sabit 5.000 TL gecikme cezası öder.", "beklenen": "gecersiz", "tbk": [346], "zor": false},
+  {"no": 7, "metin": "Kiracı süresinden önce taşınırsa, konutun benzer koşullarla yeniden kiralanabileceği makul süre için kiradan sorumlu olur.", "beklenen": "gecerli", "tbk": [325], "zor": false},
+  {"no": 8, "metin": "Kiracı süresinden önce taşınırsa, yeni kiracı hemen bulunsa bile sözleşme sonuna kadarki tüm kiraları öder.", "beklenen": "gecersiz", "tbk": [325], "zor": false}
+ ]},
+ {"id":"S5","maddeler":[
+  {"no": 1, "metin": "Kiraya veren, kanunda sayılanlar dışında uygun gördüğü herhangi bir sebeple de dava açarak kiracıyı tahliye ettirebilir.", "beklenen": "gecersiz", "tbk": [354], "zor": false},
+  {"no": 2, "metin": "Teslimden altı ay sonra kiracı, serbest iradesiyle ve yazılı olarak konutu belirli bir tarihte boşaltmayı üstlenebilir.", "beklenen": "gecerli", "tbk": [352], "zor": false},
+  {"no": 3, "metin": "Kiracı bir kira yılı içinde iki haklı yazılı ihtara sebep olursa, kiraya veren kanundaki sürede dava yoluyla sözleşmeyi sona erdirebilir.", "beklenen": "gecerli", "tbk": [352], "zor": false},
+  {"no": 4, "metin": "Kiracı, konutla ilgili kiraya verene ait tüm kredi taksitlerini kiraya ek olarak öder.", "beklenen": "gecersiz", "tbk": [346], "zor": false},
+  {"no": 5, "metin": "Kullanma giderlerine ilişkin belgeler, kiracının istemesi halinde kendisine gösterilir.", "beklenen": "gecerli", "tbk": [341], "zor": false},
+  {"no": 6, "metin": "Güvence bedeli dört aylık kira tutarında belirlenmiştir.", "beklenen": "gecersiz", "tbk": [342], "zor": false},
+  {"no": 7, "metin": "Sözleşme süresince kiracı aleyhine olacak şekilde, kira bedeli dışındaki koşullar kiraya veren tarafından tek taraflı değiştirilebilir.", "beklenen": "gecersiz", "tbk": [343], "zor": false},
+  {"no": 8, "metin": "Kiracı sözleşme bitiminde konutu olağan kullanımdan doğan eskime ve bozulmalardan sorumlu olmaksızın geri verir.", "beklenen": "gecerli", "tbk": [334], "zor": false}
+ ]},
+ {"id":"S6","maddeler":[
+  {"no": 1, "metin": "Aylık kira 18.000 TL'dir. Kiracı 60.000 TL güvence bedelini vadeli tasarruf hesabına yatırır.", "beklenen": "gecersiz", "tbk": [342], "zor": true},
+  {"no": 2, "metin": "Aylık kira 20.000 TL'dir. Kiracı 60.000 TL güvence bedelini vadeli tasarruf hesabına yatırır.", "beklenen": "gecerli", "tbk": [342], "zor": true},
+  {"no": 3, "metin": "Üç aylık kira tutarındaki güvenceye ek olarak, demirbaşlar için bir aylık kira tutarında senet alınır.", "beklenen": "gecersiz", "tbk": [342], "zor": true},
+  {"no": 4, "metin": "İki aylık kira tutarındaki güvence bedeli, kiraya verenin şahsi vadesiz hesabına gönderilir.", "beklenen": "gecersiz", "tbk": [342], "zor": true},
+  {"no": 5, "metin": "Kiracı güvence olarak para yerine kıymetli evrak verirse bu evrak bir bankaya depo edilir.", "beklenen": "gecerli", "tbk": [342], "zor": true},
+  {"no": 6, "metin": "Kiranın geç ödendiği ayda, o aya ait kira bedeli iki katı olarak tahakkuk ettirilir.", "beklenen": "gecersiz", "tbk": [346], "zor": true},
+  {"no": 7, "metin": "Kiracı her ay kiraya ek olarak kiraya verene 750 TL hizmet katkı payı öder.", "beklenen": "gecersiz", "tbk": [346], "zor": true},
+  {"no": 8, "metin": "Kiracı, oturduğu binanın kapıcı ve asansör işletme giderlerinden kendi payına düşeni öder.", "beklenen": "gecerli", "tbk": [341], "zor": true},
+  {"no": 9, "metin": "İkinci kira yılında artış oranı, TÜFE on iki aylık ortalamasının beş puan altı olarak uygulanır.", "beklenen": "gecerli", "tbk": [344], "zor": true},
+  {"no": 10, "metin": "Yenilemede artış oranı, TÜFE on iki aylık ortalamasına beş puan eklenerek bulunur.", "beklenen": "gecersiz", "tbk": [344], "zor": true}
+ ]},
+ {"id":"S7","maddeler":[
+  {"no": 1, "metin": "Yenilemede TÜFE ve Yİ-ÜFE on iki aylık ortalamalarından hangisi yüksekse o oran uygulanır.", "beklenen": "gecersiz", "tbk": [344], "zor": true},
+  {"no": 2, "metin": "Kiracı, süre bitiminden yirmi gün önce yazılı bildirimde bulunarak sözleşmeyi sona erdirebilir.", "beklenen": "gecerli", "tbk": [347], "zor": true},
+  {"no": 3, "metin": "Kiracı süre bitiminden en az üç ay önce bildirimde bulunmazsa sözleşme bir yıl uzar.", "beklenen": "gecersiz", "tbk": [347, 343], "zor": true},
+  {"no": 4, "metin": "Kiraya veren, on yıllık uzama süresi dolunca, izleyen her uzama yılının bitiminden en az üç ay önce bildirimle sebep göstermeden sözleşmeye son verebilir.", "beklenen": "gecerli", "tbk": [347], "zor": true},
+  {"no": 5, "metin": "Kiraya veren, beşinci uzama yılının sonunda üç ay önce bildirerek sebep göstermeden sözleşmeye son verebilir.", "beklenen": "gecersiz", "tbk": [347], "zor": true},
+  {"no": 6, "metin": "Tahliye taahhüdü, anahtar teslim edilmeden önce sözleşmeden ayrı bir belge olarak imzalanır ve geçerli sayılır.", "beklenen": "gecersiz", "tbk": [352], "zor": true},
+  {"no": 7, "metin": "Konutu edinen kişi, kendisi için konut ihtiyacı varsa edinmeden başlayarak bir ay içinde yazılı bildirmek koşuluyla altı ay sonra dava açabilir.", "beklenen": "gecerli", "tbk": [351], "zor": true},
+  {"no": 8, "metin": "Konutu edinen kişi, ihtiyaç halinde herhangi bir bildirim veya bekleme süresi olmadan hemen tahliye davası açabilir.", "beklenen": "gecersiz", "tbk": [351], "zor": true},
+  {"no": 9, "metin": "Tarafların fesih bildirimini telefonda sözlü olarak yapması yeterlidir.", "beklenen": "gecersiz", "tbk": [348], "zor": true},
+  {"no": 10, "metin": "Kiracı taşınırken kabul edilebilir ve ödeme gücü olan, aynı koşulları üstlenmeye hazır yeni bir kiracı bulursa kira borcundan kurtulur.", "beklenen": "gecerli", "tbk": [325], "zor": true}
+ ]},
+ {"id":"S8","maddeler":[
+  {"no": 1, "metin": "Aylık kira 14.500 TL'dir. Güvence olarak vadeli tasarruf hesabına 43.500 TL yatırılır.", "beklenen": "gecerli", "tbk": [342], "zor": true},
+  {"no": 2, "metin": "Aylık kira 17.250 TL'dir. Güvence olarak vadeli tasarruf hesabına 52.000 TL yatırılır.", "beklenen": "gecersiz", "tbk": [342], "zor": true},
+  {"no": 3, "metin": "Aylık kira 22.400 TL'dir. Güvence olarak 40.000 TL vadeli hesaba yatırılır, ayrıca 30.000 TL değerinde kıymetli evrak bankaya depo edilir.", "beklenen": "gecersiz", "tbk": [342], "zor": true},
+  {"no": 4, "metin": "Aylık kira 22.400 TL'dir. Güvence olarak 40.000 TL vadeli hesaba yatırılır, ayrıca 27.000 TL değerinde kıymetli evrak bankaya depo edilir.", "beklenen": "gecerli", "tbk": [342], "zor": true},
+  {"no": 5, "metin": "Güvence bedeli, yıllık toplam kira bedelinin yüzde yirmi beşi olup vadeli tasarruf hesabına yatırılır.", "beklenen": "gecerli", "tbk": [342], "zor": true},
+  {"no": 6, "metin": "Güvence bedeli, yıllık toplam kira bedelinin yüzde otuzu olup vadeli tasarruf hesabına yatırılır.", "beklenen": "gecersiz", "tbk": [342], "zor": true},
+  {"no": 7, "metin": "Yenileme tarihinde TÜFE on iki aylık ortalaması yüzde 34'tür. Aylık kira 20.000 TL'den 26.800 TL'ye çıkarılır.", "beklenen": "gecerli", "tbk": [344], "zor": true},
+  {"no": 8, "metin": "Yenileme tarihinde TÜFE on iki aylık ortalaması yüzde 34'tür. Aylık kira 15.000 TL'den 20.250 TL'ye çıkarılır.", "beklenen": "gecersiz", "tbk": [344], "zor": true},
+  {"no": 9, "metin": "Yenileme tarihinde TÜFE on iki aylık ortalaması yüzde 34'tür. Aylık kira 18.500 TL'den 24.750 TL'ye çıkarılır.", "beklenen": "gecerli", "tbk": [344], "zor": true},
+  {"no": 10, "metin": "Yenileme tarihinde TÜFE on iki aylık ortalaması yüzde 34, yıllık TÜFE değişimi yüzde 29'dur. Aylık kira 16.000 TL'den 21.200 TL'ye çıkarılır.", "beklenen": "gecerli", "tbk": [344], "zor": true}
+ ]},
+ {"id":"S9","maddeler":[
+  {"no": 1, "metin": "Sözleşme 30 Haziran'da sona ermektedir. Kiracı 10 Haziran'da yazılı bildirimde bulunursa sözleşme uzamaz.", "beklenen": "gecerli", "tbk": [347], "zor": true},
+  {"no": 2, "metin": "Sözleşme 30 Haziran'da sona ermektedir. Kiracı 20 Haziran'da yazılı bildirimde bulunursa sözleşme uzamaz.", "beklenen": "gecersiz", "tbk": [347], "zor": true},
+  {"no": 3, "metin": "Sözleşme 30 Haziran'da sona ermektedir. Kiracının yenilememe bildirimi en geç 1 Haziran'da yapılmalıdır; sonraki bildirim geçersiz sayılır.", "beklenen": "gecersiz", "tbk": [347, 343], "zor": true},
+  {"no": 4, "metin": "İlk süresi bir yıl olan sözleşmede kiraya veren, sekizinci uzama yılının sonunda sebep göstermeden sözleşmeyi sona erdirebilir.", "beklenen": "gecersiz", "tbk": [347], "zor": true},
+  {"no": 5, "metin": "İlk süresi bir yıl olan sözleşmede kiraya veren, on ikinci uzama yılının bitiminden dört ay önce bildirimde bulunarak sebep göstermeden sözleşmeyi sona erdirebilir.", "beklenen": "gecerli", "tbk": [347], "zor": true},
+  {"no": 6, "metin": "Konut 1 Mart'ta teslim edilmiştir. Kiracının 15 Nisan'da yazılı olarak verdiği tahliye taahhüdü geçerlidir.", "beklenen": "gecerli", "tbk": [352], "zor": true},
+  {"no": 7, "metin": "Konut 1 Mart'ta teslim edilecektir. Kiracının 20 Şubat'ta yazılı olarak verdiği tahliye taahhüdü geçerlidir.", "beklenen": "gecersiz", "tbk": [352], "zor": true},
+  {"no": 8, "metin": "Konutu 1 Mart'ta edinen ve konuta ihtiyacı olan kişi, 20 Mart'ta yazılı bildirim yaparak 5 Eylül'de dava açabilir.", "beklenen": "gecerli", "tbk": [351], "zor": true},
+  {"no": 9, "metin": "Konutu 1 Mart'ta edinen ve konuta ihtiyacı olan kişi, 10 Nisan'da yazılı bildirim yaparak 5 Eylül'de dava açabilir.", "beklenen": "gecersiz", "tbk": [351], "zor": true},
+  {"no": 10, "metin": "Konutu 1 Mart'ta edinen ve konuta ihtiyacı olan kişi, 15 Mart'ta yazılı bildirim yaparak 1 Haziran'da dava açabilir.", "beklenen": "gecersiz", "tbk": [351], "zor": true}
+ ]}
+]

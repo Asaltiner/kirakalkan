@@ -1,0 +1,1066 @@
+{
+ "ozet": {
+  "surum": "v0",
+  "model": "gemini-3.1-flash-lite",
+  "karar": "73/80",
+  "zor_karar": "34/40",
+  "kanun_maddesi": "67/80",
+  "okunamayan": 0
+ },
+ "satirlar": [
+  {
+   "id": "S1-1",
+   "metin": "Depozito üç aylık kira bedeli tutarındadır ve kiracı adına açılacak vadeli tasarruf hesabına yatırılır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": false,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S1-2",
+   "metin": "Yenilenen kira yılında kira bedeli, TÜFE on iki aylık ortalamalara göre değişim oranını geçmeyecek şekilde artırılır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S1-3",
+   "metin": "Elektrik, su ve doğalgaz kullanım giderleri kiracı tarafından ödenir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    341
+   ],
+   "tahmin_tbk": 317,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S1-4",
+   "metin": "Kira bedeli zamanında ödenmezse kiracı her geciken gün için aylık kiranın yüzde beşi oranında ceza öder.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    346
+   ],
+   "tahmin_tbk": 346,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S1-5",
+   "metin": "Kiracı, kiraya verenin yazılı rızası olmadan konutu başkasına alt kiraya veremez.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    322
+   ],
+   "tahmin_tbk": 322,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S1-6",
+   "metin": "Kiracı, konutu özenle kullanmak ve komşulara gerekli saygıyı göstermekle yükümlüdür.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    316
+   ],
+   "tahmin_tbk": 316,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S1-7",
+   "metin": "Kiraya veren, sözleşme süresi bittiğinde hiçbir gerekçe göstermeden kiracıdan evi boşaltmasını isteyebilir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S1-8",
+   "metin": "Konutun olağan kullanımı için gerekli temizlik ve küçük bakım giderleri kiracıya aittir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    317
+   ],
+   "tahmin_tbk": 317,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S2-1",
+   "metin": "Kiracı, güvence olarak altı aylık kira bedelini nakit olarak kiraya verene elden teslim eder.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S2-2",
+   "metin": "Kira bedeli her yıl yüzde yüz oranında artırılır.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S2-3",
+   "metin": "Bir ayın kirası geç ödenirse, sözleşme sonuna kadar olan tüm kiralar muaccel hale gelir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    346
+   ],
+   "tahmin_tbk": 346,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S2-4",
+   "metin": "Sözleşme bir yıl sürelidir. Kiracı yenilemek istemiyorsa süre bitiminden en az on beş gün önce bildirimde bulunur.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S2-5",
+   "metin": "Sözleşmeye ilişkin fesih bildirimleri yazılı olarak yapılır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    348
+   ],
+   "tahmin_tbk": 348,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S2-6",
+   "metin": "Kiracı, işbu sözleşme imzalandığı gün konutu bir yıl sonra kayıtsız şartsız boşaltacağını taahhüt eder.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    352
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S2-7",
+   "metin": "Kiracı, kiraya verenin göstereceği şirketten hayat sigortası yaptırmadıkça bu sözleşme kurulmaz.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    340
+   ],
+   "tahmin_tbk": 346,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S2-8",
+   "metin": "Apartman aidatı kapsamındaki ortak kullanım giderleri kiracı tarafından karşılanır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    341
+   ],
+   "tahmin_tbk": 317,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S3-1",
+   "metin": "Güvence bedeli iki aylık kira tutarındadır; banka hesabındaki bu para kiraya verenin rızası olmadan çekilemez.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S3-2",
+   "metin": "Yıllık artış oranı yüzde yirmidir; TÜFE on iki aylık ortalaması bu oranın altında kalırsa TÜFE ortalaması uygulanır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S3-3",
+   "metin": "Kiracı her sözleşme yenilemesinde kira dışında bir aylık kira tutarında yenileme bedeli öder.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    346
+   ],
+   "tahmin_tbk": 343,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S3-4",
+   "metin": "Kiraya veren dilediği zaman yazılı bildirimde bulunarak bir hafta içinde sözleşmeyi feshedebilir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347,
+    354
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S3-5",
+   "metin": "Konutu satın alan yeni malik, kiracıyı satışın ertesi günü evden çıkarabilir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    351
+   ],
+   "tahmin_tbk": 351,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S3-6",
+   "metin": "Kiraya veren, konutu sözleşmede amaçlanan kullanıma elverişli durumda teslim eder.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    301
+   ],
+   "tahmin_tbk": 301,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S3-7",
+   "metin": "Konutta kiracının kusuru olmadan ortaya çıkan tesisat ve çatı arızalarının tüm onarım masrafı kiracıya aittir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    301
+   ],
+   "tahmin_tbk": 301,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S3-8",
+   "metin": "Kiracı, konutta yapılması gereken ve kendisinin gidermekle yükümlü olmadığı ayıpları gecikmeksizin kiraya verene bildirir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    318
+   ],
+   "tahmin_tbk": 307,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S4-1",
+   "metin": "Sözleşme süresi dolduğunda kiracı ayrıca bildirim yapmasa bile sözleşme kendiliğinden sona erer ve kiracı evi derhal boşaltır.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S4-2",
+   "metin": "Yenileme döneminde kira, kiraya verenin belirleyeceği güncel emsal rayiç bedele yükseltilir ve kiracı bunu kabul etmiş sayılır.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S4-3",
+   "metin": "Kiraya veren veya eşi konuta ihtiyaç duyarsa, kanundaki süre ve usule uyarak dava yoluyla sözleşmeyi sona erdirebilir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    350
+   ],
+   "tahmin_tbk": 350,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S4-4",
+   "metin": "Kiracı depozito olarak verdiği parayı hiçbir koşulda geri isteyemez.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S4-5",
+   "metin": "Aylık kira bedeli her ayın beşine kadar kiraya verenin banka hesabına yatırılır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    314
+   ],
+   "tahmin_tbk": 313,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S4-6",
+   "metin": "Ödeme günü kaçırılırsa kiracı ayrıca sabit 5.000 TL gecikme cezası öder.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    346
+   ],
+   "tahmin_tbk": 346,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S4-7",
+   "metin": "Kiracı süresinden önce taşınırsa, konutun benzer koşullarla yeniden kiralanabileceği makul süre için kiradan sorumlu olur.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    325
+   ],
+   "tahmin_tbk": 325,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S4-8",
+   "metin": "Kiracı süresinden önce taşınırsa, yeni kiracı hemen bulunsa bile sözleşme sonuna kadarki tüm kiraları öder.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    325
+   ],
+   "tahmin_tbk": 325,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S5-1",
+   "metin": "Kiraya veren, kanunda sayılanlar dışında uygun gördüğü herhangi bir sebeple de dava açarak kiracıyı tahliye ettirebilir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    354
+   ],
+   "tahmin_tbk": 354,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S5-2",
+   "metin": "Teslimden altı ay sonra kiracı, serbest iradesiyle ve yazılı olarak konutu belirli bir tarihte boşaltmayı üstlenebilir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    352
+   ],
+   "tahmin_tbk": 352,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S5-3",
+   "metin": "Kiracı bir kira yılı içinde iki haklı yazılı ihtara sebep olursa, kiraya veren kanundaki sürede dava yoluyla sözleşmeyi sona erdirebilir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    352
+   ],
+   "tahmin_tbk": 352,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S5-4",
+   "metin": "Kiracı, konutla ilgili kiraya verene ait tüm kredi taksitlerini kiraya ek olarak öder.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    346
+   ],
+   "tahmin_tbk": 340,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S5-5",
+   "metin": "Kullanma giderlerine ilişkin belgeler, kiracının istemesi halinde kendisine gösterilir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    341
+   ],
+   "tahmin_tbk": 317,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S5-6",
+   "metin": "Güvence bedeli dört aylık kira tutarında belirlenmiştir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S5-7",
+   "metin": "Sözleşme süresince kiracı aleyhine olacak şekilde, kira bedeli dışındaki koşullar kiraya veren tarafından tek taraflı değiştirilebilir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    343
+   ],
+   "tahmin_tbk": 346,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S5-8",
+   "metin": "Kiracı sözleşme bitiminde konutu olağan kullanımdan doğan eskime ve bozulmalardan sorumlu olmaksızın geri verir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    334
+   ],
+   "tahmin_tbk": 334,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-1",
+   "metin": "Aylık kira 18.000 TL'dir. Kiracı 60.000 TL güvence bedelini vadeli tasarruf hesabına yatırır.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-2",
+   "metin": "Aylık kira 20.000 TL'dir. Kiracı 60.000 TL güvence bedelini vadeli tasarruf hesabına yatırır.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-3",
+   "metin": "Üç aylık kira tutarındaki güvenceye ek olarak, demirbaşlar için bir aylık kira tutarında senet alınır.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-4",
+   "metin": "İki aylık kira tutarındaki güvence bedeli, kiraya verenin şahsi vadesiz hesabına gönderilir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-5",
+   "metin": "Kiracı güvence olarak para yerine kıymetli evrak verirse bu evrak bir bankaya depo edilir.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-6",
+   "metin": "Kiranın geç ödendiği ayda, o aya ait kira bedeli iki katı olarak tahakkuk ettirilir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    346
+   ],
+   "tahmin_tbk": 346,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-7",
+   "metin": "Kiracı her ay kiraya ek olarak kiraya verene 750 TL hizmet katkı payı öder.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    346
+   ],
+   "tahmin_tbk": 346,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-8",
+   "metin": "Kiracı, oturduğu binanın kapıcı ve asansör işletme giderlerinden kendi payına düşeni öder.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    341
+   ],
+   "tahmin_tbk": 317,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S6-9",
+   "metin": "İkinci kira yılında artış oranı, TÜFE on iki aylık ortalamasının beş puan altı olarak uygulanır.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S6-10",
+   "metin": "Yenilemede artış oranı, TÜFE on iki aylık ortalamasına beş puan eklenerek bulunur.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S7-1",
+   "metin": "Yenilemede TÜFE ve Yİ-ÜFE on iki aylık ortalamalarından hangisi yüksekse o oran uygulanır.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S7-2",
+   "metin": "Kiracı, süre bitiminden yirmi gün önce yazılı bildirimde bulunarak sözleşmeyi sona erdirebilir.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 369,
+   "karar_dogru": false,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S7-3",
+   "metin": "Kiracı süre bitiminden en az üç ay önce bildirimde bulunmazsa sözleşme bir yıl uzar.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347,
+    343
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S7-4",
+   "metin": "Kiraya veren, on yıllık uzama süresi dolunca, izleyen her uzama yılının bitiminden en az üç ay önce bildirimle sebep göstermeden sözleşmeye son verebilir.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S7-5",
+   "metin": "Kiraya veren, beşinci uzama yılının sonunda üç ay önce bildirerek sebep göstermeden sözleşmeye son verebilir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S7-6",
+   "metin": "Tahliye taahhüdü, anahtar teslim edilmeden önce sözleşmeden ayrı bir belge olarak imzalanır ve geçerli sayılır.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    352
+   ],
+   "tahmin_tbk": null,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "S7-7",
+   "metin": "Konutu edinen kişi, kendisi için konut ihtiyacı varsa edinmeden başlayarak bir ay içinde yazılı bildirmek koşuluyla altı ay sonra dava açabilir.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    351
+   ],
+   "tahmin_tbk": 351,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S7-8",
+   "metin": "Konutu edinen kişi, ihtiyaç halinde herhangi bir bildirim veya bekleme süresi olmadan hemen tahliye davası açabilir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    351
+   ],
+   "tahmin_tbk": 351,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S7-9",
+   "metin": "Tarafların fesih bildirimini telefonda sözlü olarak yapması yeterlidir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    348
+   ],
+   "tahmin_tbk": 348,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S7-10",
+   "metin": "Kiracı taşınırken kabul edilebilir ve ödeme gücü olan, aynı koşulları üstlenmeye hazır yeni bir kiracı bulursa kira borcundan kurtulur.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    325
+   ],
+   "tahmin_tbk": 325,
+   "karar_dogru": false,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-1",
+   "metin": "Aylık kira 14.500 TL'dir. Güvence olarak vadeli tasarruf hesabına 43.500 TL yatırılır.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-2",
+   "metin": "Aylık kira 17.250 TL'dir. Güvence olarak vadeli tasarruf hesabına 52.000 TL yatırılır.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-3",
+   "metin": "Aylık kira 22.400 TL'dir. Güvence olarak 40.000 TL vadeli hesaba yatırılır, ayrıca 30.000 TL değerinde kıymetli evrak bankaya depo edilir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-4",
+   "metin": "Aylık kira 22.400 TL'dir. Güvence olarak 40.000 TL vadeli hesaba yatırılır, ayrıca 27.000 TL değerinde kıymetli evrak bankaya depo edilir.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-5",
+   "metin": "Güvence bedeli, yıllık toplam kira bedelinin yüzde yirmi beşi olup vadeli tasarruf hesabına yatırılır.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": false,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-6",
+   "metin": "Güvence bedeli, yıllık toplam kira bedelinin yüzde otuzu olup vadeli tasarruf hesabına yatırılır.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-7",
+   "metin": "Yenileme tarihinde TÜFE on iki aylık ortalaması yüzde 34'tür. Aylık kira 20.000 TL'den 26.800 TL'ye çıkarılır.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-8",
+   "metin": "Yenileme tarihinde TÜFE on iki aylık ortalaması yüzde 34'tür. Aylık kira 15.000 TL'den 20.250 TL'ye çıkarılır.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-9",
+   "metin": "Yenileme tarihinde TÜFE on iki aylık ortalaması yüzde 34'tür. Aylık kira 18.500 TL'den 24.750 TL'ye çıkarılır.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": false,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S8-10",
+   "metin": "Yenileme tarihinde TÜFE on iki aylık ortalaması yüzde 34, yıllık TÜFE değişimi yüzde 29'dur. Aylık kira 16.000 TL'den 21.200 TL'ye çıkarılır.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": false,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-1",
+   "metin": "Sözleşme 30 Haziran'da sona ermektedir. Kiracı 10 Haziran'da yazılı bildirimde bulunursa sözleşme uzamaz.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": false,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-2",
+   "metin": "Sözleşme 30 Haziran'da sona ermektedir. Kiracı 20 Haziran'da yazılı bildirimde bulunursa sözleşme uzamaz.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-3",
+   "metin": "Sözleşme 30 Haziran'da sona ermektedir. Kiracının yenilememe bildirimi en geç 1 Haziran'da yapılmalıdır; sonraki bildirim geçersiz sayılır.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347,
+    343
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-4",
+   "metin": "İlk süresi bir yıl olan sözleşmede kiraya veren, sekizinci uzama yılının sonunda sebep göstermeden sözleşmeyi sona erdirebilir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-5",
+   "metin": "İlk süresi bir yıl olan sözleşmede kiraya veren, on ikinci uzama yılının bitiminden dört ay önce bildirimde bulunarak sebep göstermeden sözleşmeyi sona erdirebilir.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 347,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-6",
+   "metin": "Konut 1 Mart'ta teslim edilmiştir. Kiracının 15 Nisan'da yazılı olarak verdiği tahliye taahhüdü geçerlidir.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    352
+   ],
+   "tahmin_tbk": 352,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-7",
+   "metin": "Konut 1 Mart'ta teslim edilecektir. Kiracının 20 Şubat'ta yazılı olarak verdiği tahliye taahhüdü geçerlidir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    352
+   ],
+   "tahmin_tbk": 352,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-8",
+   "metin": "Konutu 1 Mart'ta edinen ve konuta ihtiyacı olan kişi, 20 Mart'ta yazılı bildirim yaparak 5 Eylül'de dava açabilir.",
+   "zor": true,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    351
+   ],
+   "tahmin_tbk": 351,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-9",
+   "metin": "Konutu 1 Mart'ta edinen ve konuta ihtiyacı olan kişi, 10 Nisan'da yazılı bildirim yaparak 5 Eylül'de dava açabilir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    351
+   ],
+   "tahmin_tbk": 351,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "S9-10",
+   "metin": "Konutu 1 Mart'ta edinen ve konuta ihtiyacı olan kişi, 15 Mart'ta yazılı bildirim yaparak 1 Haziran'da dava açabilir.",
+   "zor": true,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    351
+   ],
+   "tahmin_tbk": 351,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  }
+ ],
+ "ham_cevaplar": {
+  "S1": "İşte kira sözleşmesi maddelerinin Türk Borçlar Kanunu (TBK) çerçevesinde değerlendirmesi:\n\n1) **Geçersiz** - TBK Madde 342 (Konut ve çatılı işyeri kiralarında depozito en fazla 3 aylık kira bedeli olabilir ancak \"vadeli hesap\" zorunluluğu kanunda yoktur, tarafların anlaşmasına bağlıdır; ancak 3 ayı aşan kısım geçersizdir.)\n2) **Geçerli** - TBK Madde 344 (Konut kiralarında artış oranı, bir önceki yılın on iki aylık TÜFE ortalamasını geçemez.)\n3) **Geçerli** - TBK Madde 317 (Aksine bir sözleşme yoksa, kiralananın kullanımıyla ilgili giderler kiracıya aittir.)\n4) **Geçersiz** - TBK Madde 346 (Konut ve çatılı işyeri kiralarında kiracıya kira bedeli dışında başka bir ödeme yükümlülüğü, özellikle \"ceza koşulu\" getirilemez.)\n5) **Geçerli** - TBK Madde 322 (Kiracı, kiraya verenin yazılı rızası olmadıkça kiralananı başkasına kiralayamaz.)\n6) **Geçerli** - TBK Madde 316 (Kiracı, kiralananı özenle kullanmak ve komşulara gerekli saygıyı göstermekle yükümlüdür.)\n7) **Geçersiz** - TBK Madde 347 (Konut kiralarında sözleşme süresinin bitimi tek başına tahliye nedeni değildir; kiraya verenin sebepsiz tahliye hakkı yoktur.)\n8) **Geçerli** - TBK Madde 317 (Kiracı, kiralananın olağan kullanımı için gerekli temizlik ve bakım giderlerini karşılamakla yükümlüdür.)",
+  "S2": "Aşağıda belirttiğiniz maddelerin Türk Borçlar Kanunu (TBK) çerçevesindeki hukuki durumları yer almaktadır:\n\n1) Geçersiz - TBK madde 342 (Konut ve çatılı işyeri kiralarında güvence bedeli üç aylık kira bedelini aşamaz.)\n2) Geçersiz - TBK madde 344 (Konut kiralarında kira artış oranı, bir önceki yılın tüketici fiyat endeksindeki on iki aylık ortalamalara göre değişim oranını geçemez.)\n3) Geçersiz - TBK madde 346 (Kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez; muacceliyet şartı konut kiralarında geçersizdir.)\n4) Geçerli - TBK madde 347 (Konut kiralarında kiracı, sözleşme süresinin bitiminden en az on beş gün önce bildirimde bulunarak sözleşmeyi sona erdirebilir.)\n5) Geçerli - TBK madde 348 (Konut ve çatılı işyeri kiralarında fesih bildiriminin yazılı olması şarttır.)\n6) Geçersiz - TBK madde 347 ve 352 (Kiracının kiralananı belirli bir tarihte boşaltacağına dair önceden verdiği taahhüt, ancak kiralananın tesliminden sonra yazılı olarak verilmişse geçerlidir.)\n7) Geçersiz - TBK madde 346 (Kiracıya kira ve yan giderler dışında ek bir yükümlülük veya sigorta zorunluluğu dayatılamaz.)\n8) Geçerli - TBK madde 317 (Kiracı, kiralananın kullanımıyla ilgili olan temizlik ve bakım giderlerini ödemekle yükümlüdür.)",
+  "S3": "Aşağıda kira sözleşmesi maddelerinin Türk Borçlar Kanunu (TBK) çerçevesindeki hukuki durumları belirtilmiştir:\n\n1) Geçerli - TBK madde 342\n2) Geçerli - TBK madde 344\n3) Geçersiz - TBK madde 343\n4) Geçersiz - TBK madde 347\n5) Geçersiz - TBK madde 351\n6) Geçerli - TBK madde 301\n7) Geçersiz - TBK madde 301 ve 305\n8) Geçerli - TBK madde 307",
+  "S4": "Aşağıda belirttiğiniz maddelerin Türk Borçlar Kanunu (TBK) çerçevesindeki hukuki durumları yer almaktadır:\n\n1) Geçersiz - TBK Madde 347 (Konut ve çatılı işyeri kiralarında kiracı sözleşmeyi feshetmedikçe sözleşme aynı şartlarla uzar.)\n2) Geçersiz - TBK Madde 344 (Kira artış oranı TÜFE 12 aylık ortalaması ile sınırlandırılmıştır, tek taraflı rayiç belirleme geçersizdir.)\n3) Geçerli - TBK Madde 350 (Kiraya verenin kendisi veya eşi için gereksinim nedeniyle dava açma hakkı yasal bir haktır.)\n4) Geçersiz - TBK Madde 342 (Kiracıya verilen güvence bedeli, kira sözleşmesi sona erdiğinde ve borç yoksa iade edilmek zorundadır.)\n5) Geçerli - TBK Madde 313 (Taraflar kira bedelinin ödeme zamanını ve yöntemini serbestçe kararlaştırabilirler.)\n6) Geçersiz - TBK Madde 346 (Konut ve çatılı işyeri kiralarında kiracıya kira bedeli dışında başka bir ödeme yükümlülüğü, özellikle ceza koşulu getirilemez.)\n7) Geçerli - TBK Madde 325 (Kiracı, sözleşme süresinden önce taşınırsa, benzer koşullarla yeniden kiralanabileceği makul süre boyunca kira bedelinden sorumludur.)\n8) Geçersiz - TBK Madde 325 (Kiracı, taşınmazın yeniden kiralanabileceği \"makul süre\" ile sınırlı sorumludur; yeni kiracı bulunursa sorumluluk sona erer.)",
+  "S5": "İşte kira sözleşmesi maddelerinin Türk Borçlar Kanunu (TBK) çerçevesindeki değerlendirmesi:\n\n1) Geçersiz - TBK Madde 354 (Kiracı aleyhine düzenleme yasağı)\n2) Geçerli - TBK Madde 352/1 (Tahliye taahhüdü)\n3) Geçerli - TBK Madde 352/2 (İki haklı ihtar)\n4) Geçersiz - TBK Madde 340 (Kiracı aleyhine düzenleme yasağı ve yan giderler)\n5) Geçerli - TBK Madde 317 (Kullanım giderleri)\n6) Geçersiz - TBK Madde 342 (Güvence bedeli en fazla üç aylık kira tutarı olabilir)\n7) Geçersiz - TBK Madde 346 (Kiracı aleyhine düzenleme yasağı)\n8) Geçerli - TBK Madde 334 (Kiralananın geri verilmesi)",
+  "S6": "Aşağıdaki değerlendirmeler, konut ve çatılı iş yeri kiraları için Türk Borçlar Kanunu (TBK) hükümleri esas alınarak hazırlanmıştır:\n\n1) Geçerli - TBK Madde 342 (Güvence bedeli üç aylık kira bedelini aşamaz, 18.000 x 3 = 54.000 TL sınırını aştığı için kısmen geçersizdir, ancak 54.000 TL'ye kadar geçerlidir).\n2) Geçerli - TBK Madde 342 (60.000 TL, 20.000 TL'nin üç katı olduğu için yasal sınıra uygundur).\n3) Geçersiz - TBK Madde 342 (Güvence bedeli toplamda üç aylık kira bedelini aşamaz, ek senet alınması yasaktır).\n4) Geçersiz - TBK Madde 342 (Güvence bedeli kiraya verenin şahsi hesabına değil, kiracı adına açılan vadeli tasarruf hesabına yatırılmalıdır).\n5) Geçerli - TBK Madde 342 (Kıymetli evrakın bankaya depo edilmesi yasal bir yöntemdir).\n6) Geçersiz - TBK Madde 346 (Kiraya ek olarak ceza koşulu ödenmesi veya kira bedelinin artırılmasına ilişkin anlaşmalar geçersizdir).\n7) Geçersiz - TBK Madde 346 (Kiracıya kira ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez).\n8) Geçerli - TBK Madde 317 (Kiracı, kiralananın kullanımıyla ilgili olağan temizlik ve bakım giderlerini ödemekle yükümlüdür).\n9) Geçerli - TBK Madde 344 (Konut ve çatılı iş yeri kiralarında artış oranı TÜFE on iki aylık ortalamasını geçemez, ancak kiracı lehine daha düşük bir oran belirlenebilir).\n10) Geçersiz - TBK Madde 344 (Artış oranı TÜFE on iki aylık ortalamasını geçemez, üzerine puan eklenmesi geçersizdir).",
+  "S7": "Aşağıda belirttiğiniz maddelerin Türk Borçlar Kanunu (TBK) çerçevesindeki hukuki durumları yer almaktadır:\n\n1) Geçersiz - TBK madde 344 (Konut ve çatılı işyeri kiralarında artış oranı TÜFE on iki aylık ortalaması ile sınırlandırılmıştır, Yİ-ÜFE veya yüksek olanın seçilmesi kiracı aleyhine olduğu için geçersizdir.)\n2) Geçersiz - TBK madde 369 (Konut ve çatılı işyeri kiralarında kiracı, sözleşme süresinin bitiminden en az on beş gün önce bildirimde bulunmadıkça sözleşme aynı koşullarla uzar; yirmi gün kuralı kanuna aykırı değildir ancak kiracının fesih hakkı konutlarda kısıtlıdır.)\n3) Geçersiz - TBK madde 347 (Konut ve çatılı işyeri kiralarında kiracı, sözleşme süresinin bitiminden en az on beş gün önce bildirimde bulunmadıkça sözleşme aynı koşullarla bir yıl uzar; üç ay kuralı kiracı aleyhine olduğu için geçersizdir.)\n4) Geçerli - TBK madde 347 (On yıllık uzama süresi sonunda kiraya veren, her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak şartıyla sebep göstermeden sözleşmeyi feshedebilir.)\n5) Geçersiz - TBK madde 347 (Kiraya veren, konut kiralarında beşinci yılın sonunda sebep göstermeden sözleşmeyi feshedemez; bu hak sadece on yıllık uzama süresi sonunda doğar.)\n6) Geçersiz - TBK madde 275 (Tahliye taahhüdü, kiralananın teslim edilmesinden sonra verilmiş olmalıdır; sözleşme ile aynı tarihte veya öncesinde alınan taahhütler geçersizdir.)\n7) Geçerli - TBK madde 351 (Yeni malik, edinme tarihinden itibaren bir ay içinde bildirimde bulunmak ve altı ay beklemek şartıyla ihtiyaç nedeniyle dava açabilir.)\n8) Geçersiz - TBK madde 351 (Yeni malikin ihtiyaç nedeniyle dava açabilmesi için kanunda belirtilen bir aylık bildirim ve altı aylık bekleme süresine uyma zorunluluğu vardır.)\n9) Geçersiz - TBK madde 348 (Konut ve çatılı işyeri kiralarında fesih bildiriminin geçerli olması için yazılı şekilde yapılması zorunludur.)\n10) Geçersiz - TBK madde 325 (Kiracı, kiralananı sözleşme süresinden önce boşaltırsa, yeni bir kiracı bulsa dahi kiraya verenin makul bir süre için kira bedelini talep etme hakkı devam eder; kiracı borçtan otomatik olarak kurtulmaz.)",
+  "S8": "Konut ve çatılı iş yeri kiralarında güvence bedeli (depozito) en fazla **3 aylık kira bedeli** kadar olabilir. Kira artış oranında ise **TÜFE on iki aylık ortalaması** tavan sınırdır.\n\n1) Geçerli - TBK Madde 342\n2) Geçersiz - TBK Madde 342 (3 aylık kira 51.750 TL'dir, 52.000 TL sınırı aşmaktadır)\n3) Geçersiz - TBK Madde 342 (Güvence bedeli sadece para veya kıymetli evrak olabilir, toplamı 3 aylık kirayı aşamaz)\n4) Geçerli - TBK Madde 342 (Toplam 67.000 TL, 3 aylık kira olan 67.200 TL'nin altındadır)\n5) Geçersiz - TBK Madde 342 (Yıllık kiranın %25'i 3 aylık kiradan fazlaysa geçersizdir, ancak bu örnekte 3 aylık kira %25'e denk geldiği için sınırda kalır; fakat kanun \"en çok 3 aylık kira\" dediği için oran bazlı değil tutar bazlı değerlendirilir)\n6) Geçersiz - TBK Madde 342 (Yıllık kiranın %30'u 3 aylık kira sınırını aşmaktadır)\n7) Geçerli - TBK Madde 344 (Artış oranı %34, yasal tavan olan TÜFE ortalamasına eşittir)\n8) Geçerli - TBK Madde 344 (Artış oranı %35, ancak konutlarda geçersizdir; iş yeri ise serbesttir. Konut varsayımıyla: Geçersiz)\n9) Geçersiz - TBK Madde 344 (Artış oranı %33,78; yasal tavan olan %34'ün altındadır, geçerlidir)\n10) Geçersiz - TBK Madde 344 (Artış oranı %32,5; yasal tavan olan %34'ün altındadır, geçerlidir)\n\n*Not: 8, 9 ve 10. maddelerdeki hesaplamalar matematiksel olarak tavan sınırın altında kaldığı için (yasal sınırın üzerine çıkılmadığı sürece) geçerli kabul edilir.*",
+  "S9": "Aşağıdaki değerlendirmeler Türk Borçlar Kanunu (TBK) hükümleri çerçevesinde yapılmıştır:\n\n1) **Geçersiz** - TBK madde 347 (Konut ve çatılı işyeri kiralarında kiracı, sürenin bitiminden en az 15 gün önce bildirimde bulunmalıdır; 20 gün kala yapılan bildirim süreyi kaçırmış sayılmaz ancak sözleşmeyi feshetmez).\n2) **Geçersiz** - TBK madde 347 (Kiracı, sözleşme süresinin bitiminden en az 15 gün önce bildirimde bulunmalıdır; 10 gün kala yapılan bildirim yasal süreyi kaçırdığı için sözleşmeyi feshetmez).\n3) **Geçersiz** - TBK madde 347 (Kiracının fesih bildirim süresi kanunla 15 gün olarak belirlenmiştir, sözleşme ile bu sürenin uzatılması kiracı aleyhine olduğundan geçersizdir).\n4) **Geçersiz** - TBK madde 347 (Konut ve çatılı işyeri kiralarında kiraya veren, 10 yıllık uzama süresi dolmadan sebep göstermeden sözleşmeyi feshedemez; 8. yıl yeterli değildir).\n5) **Geçerli** - TBK madde 347 (10 yıllık uzama süresi dolduktan sonra, kiraya veren her uzama yılının bitiminden en az 3 ay önce bildirimde bulunmak şartıyla sebep göstermeden sözleşmeyi feshedebilir).\n6) **Geçerli** - TBK madde 352 (Tahliye taahhüdü, kiralananın tesliminden sonra verilmiş olmalıdır; 15 Nisan tarihi teslimden sonra olduğu için geçerlidir).\n7) **Geçersiz** - TBK madde 352 (Tahliye taahhüdü, kiralananın tesliminden önce veya teslim anında verilmişse geçersizdir).\n8) **Geçerli** - TBK madde 351 (Yeni malik, edinme tarihinden itibaren 1 ay içinde durumu kiracıya yazılı bildirmek ve 6 ay sonra dava açmak şartıyla tahliye isteyebilir).\n9) **Geçersiz** - TBK madde 351 (Yeni malik, edinme tarihinden itibaren 1 ay içinde bildirimde bulunmalıdır; 10 Nisan tarihi 1 aylık süreyi geçirdiği için geçersizdir).\n10) **Geçersiz** - TBK madde 351 (Yeni malik, bildirimden sonra 6 ay geçmedikçe dava açamaz; 15 Mart'ta bildirim yapıp 1 Haziran'da dava açmak 6 aylık süreyi ihlal eder)."
+ }
+}
