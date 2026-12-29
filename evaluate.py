@@ -1,4 +1,6 @@
-"""Bir prompt sürümünü test setinde çalıştırır ve puanlar.  Kullanım: python evaluate.py v0"""
+"""Bir prompt sürümünü bir test setinde çalıştırır ve puanlar.
+Kullanım: python evaluate.py v0            (ana test seti)
+          python evaluate.py v0 holdout    (görülmemiş maddeler)"""
 import json
 import re
 import sys
@@ -36,8 +38,8 @@ def tahmin_al(surum, maddeler):
     return cevap, coz(cevap)
 
 
-def calistir(surum):
-    test_seti = json.loads(Path("data/test_seti.json").read_text(encoding="utf-8"))
+def calistir(surum, set_adi="test_seti"):
+    test_seti = json.loads(Path(f"data/{set_adi}.json").read_text(encoding="utf-8"))
     satirlar, ham = [], {}
     for sozlesme in test_seti:
         ham[sozlesme["id"]], tahminler = tahmin_al(surum, sozlesme["maddeler"])
@@ -53,14 +55,14 @@ def calistir(surum):
 
     zorlar = [s for s in satirlar if s["zor"]]
     ozet = {
-        "surum": surum, "model": MODEL,
+        "surum": surum, "set": set_adi, "model": MODEL,
         "karar": f"{sum(s['karar_dogru'] for s in satirlar)}/{len(satirlar)}",
         "zor_karar": f"{sum(s['karar_dogru'] for s in zorlar)}/{len(zorlar)}",
         "kanun_maddesi": f"{sum(s['tbk_dogru'] for s in satirlar)}/{len(satirlar)}",
         "okunamayan": sum(s["tahmin"] is None for s in satirlar),
     }
     Path("results").mkdir(exist_ok=True)
-    Path(f"results/{surum}.json").write_text(
+    Path(f"results/{surum}_{set_adi}.json").write_text(
         json.dumps({"ozet": ozet, "satirlar": satirlar, "ham_cevaplar": ham},
                    ensure_ascii=False, indent=1), encoding="utf-8")
 
@@ -72,4 +74,4 @@ def calistir(surum):
 
 
 if __name__ == "__main__":
-    calistir(sys.argv[1] if len(sys.argv) > 1 else "v0")
+    calistir(*(sys.argv[1:] or ["v0"]))

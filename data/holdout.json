@@ -1,0 +1,26 @@
+[
+ {"id":"H1","maddeler":[
+  {"no": 1, "metin": "Konutla ilgili zorunlu sigorta ve vergiler, aksi kararlaştırılmadığından kiraya veren tarafından ödenir.", "beklenen": "gecerli", "tbk": [302], "zor": false},
+  {"no": 2, "metin": "Aylık kira 9.500 TL'dir. Güvence olarak vadeli tasarruf hesabına 30.000 TL yatırılır.", "beklenen": "gecersiz", "tbk": [342], "zor": false},
+  {"no": 3, "metin": "Kiraya veren konutu satarsa kira sözleşmesi kendiliğinden sona erer.", "beklenen": "gecersiz", "tbk": [310], "zor": false},
+  {"no": 4, "metin": "Aylık kira 27.000 TL'dir. Güvence olarak vadeli tasarruf hesabına 54.000 TL yatırılır.", "beklenen": "gecerli", "tbk": [342], "zor": false},
+  {"no": 5, "metin": "Konut aile konutu olarak kullanılıyorsa kiracı, eşinin açık rızası olmadan sözleşmeyi feshedemez.", "beklenen": "gecerli", "tbk": [349], "zor": false},
+  {"no": 6, "metin": "TÜFE on iki aylık ortalaması yüzde 30 iken aylık kira 12.000 TL'den 16.000 TL'ye çıkarılır.", "beklenen": "gecersiz", "tbk": [344], "zor": false},
+  {"no": 7, "metin": "Kiracı her yıl kira artışına ek olarak bir aylık kira tutarında sadakat bedeli öder.", "beklenen": "gecersiz", "tbk": [346], "zor": false},
+  {"no": 8, "metin": "Kiracı, kiraya verenin yazılı rızasıyla konutta yenilik ve değişiklik yapabilir.", "beklenen": "gecerli", "tbk": [321], "zor": false},
+  {"no": 9, "metin": "Kiraya veren dilediği zaman haber vermeden konuta girip inceleme yapabilir.", "beklenen": "gecersiz", "tbk": [319], "zor": false},
+  {"no": 10, "metin": "TÜFE on iki aylık ortalaması yüzde 30 iken aylık kira 11.000 TL'den 14.000 TL'ye çıkarılır.", "beklenen": "gecerli", "tbk": [344], "zor": false}
+ ]},
+ {"id":"H2","maddeler":[
+  {"no": 1, "metin": "Kiracı ölürse ortakları veya onunla aynı konutta oturanlar sözleşmeye taraf olarak devam edebilir.", "beklenen": "gecerli", "tbk": [356], "zor": false},
+  {"no": 2, "metin": "Kiracı, eşinin rızasını almadan aile konutuna ilişkin kira sözleşmesini tek başına feshedebilir.", "beklenen": "gecersiz", "tbk": [349], "zor": false},
+  {"no": 3, "metin": "Kiracı, süre bitiminden bir ay önce yazılı bildirimde bulunarak sözleşmeyi sona erdirebilir.", "beklenen": "gecerli", "tbk": [347], "zor": false},
+  {"no": 4, "metin": "Kiracı, kiraya verenin gösterdiği mağazadan beyaz eşya satın almazsa kira sözleşmesi kurulmaz.", "beklenen": "gecersiz", "tbk": [340], "zor": false},
+  {"no": 5, "metin": "Konut el değiştirirse kira sözleşmesi yeni malikle devam eder.", "beklenen": "gecerli", "tbk": [310], "zor": false},
+  {"no": 6, "metin": "Kiraya veren fesih bildirimini kiracıya sözlü olarak yapabilir.", "beklenen": "gecersiz", "tbk": [348], "zor": false},
+  {"no": 7, "metin": "Kiracı, onarım gereken durumlarda kiraya verenin uygun zamanda konutu incelemesine katlanır.", "beklenen": "gecerli", "tbk": [319], "zor": false},
+  {"no": 8, "metin": "Kiracının kusuru olmadan ortaya çıkan tesisat ayıplarında kiracı hiçbir hak talep edemez.", "beklenen": "gecersiz", "tbk": [301, 305], "zor": false},
+  {"no": 9, "metin": "Kira bedeli her ayın ilk haftasında ödenir.", "beklenen": "gecerli", "tbk": [314], "zor": false},
+  {"no": 10, "metin": "Tahliye taahhüdü, konut teslim edilmeden önce tarih kısmı boş bırakılarak kiracıya imzalatılır.", "beklenen": "gecersiz", "tbk": [352], "zor": false}
+ ]}
+]

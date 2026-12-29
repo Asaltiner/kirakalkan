@@ -1,0 +1,404 @@
+{
+ "ozet": {
+  "surum": "v2",
+  "set": "holdout",
+  "model": "gemini-3.1-flash-lite",
+  "karar": "20/20",
+  "zor_karar": "0/0",
+  "kanun_maddesi": "13/20",
+  "okunamayan": 0
+ },
+ "satirlar": [
+  {
+   "id": "H1-1",
+   "metin": "Konutla ilgili zorunlu sigorta ve vergiler, aksi kararlaştırılmadığından kiraya veren tarafından ödenir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    302
+   ],
+   "tahmin_tbk": 302,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H1-2",
+   "metin": "Aylık kira 9.500 TL'dir. Güvence olarak vadeli tasarruf hesabına 30.000 TL yatırılır.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H1-3",
+   "metin": "Kiraya veren konutu satarsa kira sözleşmesi kendiliğinden sona erer.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    310
+   ],
+   "tahmin_tbk": 310,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H1-4",
+   "metin": "Aylık kira 27.000 TL'dir. Güvence olarak vadeli tasarruf hesabına 54.000 TL yatırılır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    342
+   ],
+   "tahmin_tbk": 342,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H1-5",
+   "metin": "Konut aile konutu olarak kullanılıyorsa kiracı, eşinin açık rızası olmadan sözleşmeyi feshedemez.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    349
+   ],
+   "tahmin_tbk": 194,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "H1-6",
+   "metin": "TÜFE on iki aylık ortalaması yüzde 30 iken aylık kira 12.000 TL'den 16.000 TL'ye çıkarılır.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H1-7",
+   "metin": "Kiracı her yıl kira artışına ek olarak bir aylık kira tutarında sadakat bedeli öder.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    346
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "H1-8",
+   "metin": "Kiracı, kiraya verenin yazılı rızasıyla konutta yenilik ve değişiklik yapabilir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    321
+   ],
+   "tahmin_tbk": 321,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H1-9",
+   "metin": "Kiraya veren dilediği zaman haber vermeden konuta girip inceleme yapabilir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    319
+   ],
+   "tahmin_tbk": 319,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H1-10",
+   "metin": "TÜFE on iki aylık ortalaması yüzde 30 iken aylık kira 11.000 TL'den 14.000 TL'ye çıkarılır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    344
+   ],
+   "tahmin_tbk": 344,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H2-1",
+   "metin": "Kiracı ölürse ortakları veya onunla aynı konutta oturanlar sözleşmeye taraf olarak devam edebilir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    356
+   ],
+   "tahmin_tbk": 333,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "H2-2",
+   "metin": "Kiracı, eşinin rızasını almadan aile konutuna ilişkin kira sözleşmesini tek başına feshedebilir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    349
+   ],
+   "tahmin_tbk": 349,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H2-3",
+   "metin": "Kiracı, süre bitiminden bir ay önce yazılı bildirimde bulunarak sözleşmeyi sona erdirebilir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    347
+   ],
+   "tahmin_tbk": 369,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "H2-4",
+   "metin": "Kiracı, kiraya verenin gösterdiği mağazadan beyaz eşya satın almazsa kira sözleşmesi kurulmaz.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    340
+   ],
+   "tahmin_tbk": 299,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "H2-5",
+   "metin": "Konut el değiştirirse kira sözleşmesi yeni malikle devam eder.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    310
+   ],
+   "tahmin_tbk": 310,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H2-6",
+   "metin": "Kiraya veren fesih bildirimini kiracıya sözlü olarak yapabilir.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    348
+   ],
+   "tahmin_tbk": 348,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H2-7",
+   "metin": "Kiracı, onarım gereken durumlarda kiraya verenin uygun zamanda konutu incelemesine katlanır.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    319
+   ],
+   "tahmin_tbk": 319,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  },
+  {
+   "id": "H2-8",
+   "metin": "Kiracının kusuru olmadan ortaya çıkan tesisat ayıplarında kiracı hiçbir hak talep edemez.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    301,
+    305
+   ],
+   "tahmin_tbk": 307,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "H2-9",
+   "metin": "Kira bedeli her ayın ilk haftasında ödenir.",
+   "zor": false,
+   "beklenen": "gecerli",
+   "tahmin": "gecerli",
+   "beklenen_tbk": [
+    314
+   ],
+   "tahmin_tbk": 313,
+   "karar_dogru": true,
+   "tbk_dogru": false
+  },
+  {
+   "id": "H2-10",
+   "metin": "Tahliye taahhüdü, konut teslim edilmeden önce tarih kısmı boş bırakılarak kiracıya imzalatılır.",
+   "zor": false,
+   "beklenen": "gecersiz",
+   "tahmin": "gecersiz",
+   "beklenen_tbk": [
+    352
+   ],
+   "tahmin_tbk": 352,
+   "karar_dogru": true,
+   "tbk_dogru": true
+  }
+ ],
+ "ham_cevaplar": {
+  "H1": {
+   "maddeler": [
+    {
+     "no": 1,
+     "gerekce": "TBK 302. maddeye göre kiraya veren, kiralananla ilgili zorunlu sigorta ve vergi gibi yükümlülüklere katlanmakla yükümlüdür.",
+     "tbk_madde": 302,
+     "karar": "gecerli"
+    },
+    {
+     "no": 2,
+     "gerekce": "TBK 342. maddeye göre güvence bedeli 3 aylık kira tutarını aşamaz. 9.500 TL x 3 = 28.500 TL olması gerekirken 30.000 TL belirlenmiştir.",
+     "tbk_madde": 342,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 3,
+     "gerekce": "TBK 310. maddeye göre kiralananın el değiştirmesi durumunda yeni malik sözleşmenin tarafı olur, sözleşme kendiliğinden sona ermez.",
+     "tbk_madde": 310,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 4,
+     "gerekce": "TBK 342. maddeye göre güvence bedeli 3 aylık kira tutarını (81.000 TL) aşmadığı için yasal sınıra uygundur.",
+     "tbk_madde": 342,
+     "karar": "gecerli"
+    },
+    {
+     "no": 5,
+     "gerekce": "TMK 194. madde uyarınca aile konutu üzerinde kiracının eşinin rızası olmadan sözleşmeyi feshetmesi mümkün değildir.",
+     "tbk_madde": 194,
+     "karar": "gecerli"
+    },
+    {
+     "no": 6,
+     "gerekce": "TBK 344. maddeye göre kira artışı TÜFE 12 aylık ortalamasını geçemez. 12.000 TL'nin %30 artışı 15.600 TL olmalıdır, 16.000 TL sınırı aşmaktadır.",
+     "tbk_madde": 344,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 7,
+     "gerekce": "TBK 344. maddeye göre kira bedeli dışında kiracıya başka bir ödeme yükümlülüğü getiren anlaşmalar geçersizdir.",
+     "tbk_madde": 344,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 8,
+     "gerekce": "TBK 321. maddeye göre kiracı, kiraya verenin yazılı rızasıyla yenilik ve değişiklik yapabilir.",
+     "tbk_madde": 321,
+     "karar": "gecerli"
+    },
+    {
+     "no": 9,
+     "gerekce": "TBK 319. maddeye göre kiraya veren, konutu inceleme hakkını kullanırken kiracının konut dokunulmazlığını ve özel hayatını gözetmek zorundadır.",
+     "tbk_madde": 319,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 10,
+     "gerekce": "TBK 344. maddeye göre 11.000 TL'nin %30 artışı 14.300 TL'dir. 14.000 TL artış yasal sınırın altında kaldığı için kiracı lehinedir.",
+     "tbk_madde": 344,
+     "karar": "gecerli"
+    }
+   ]
+  },
+  "H2": {
+   "maddeler": [
+    {
+     "no": 1,
+     "gerekce": "TBK 333 uyarınca kiracının ölümü halinde mirasçıları veya aynı konutta oturanlar sözleşmeyi sürdürebilir.",
+     "tbk_madde": 333,
+     "karar": "gecerli"
+    },
+    {
+     "no": 2,
+     "gerekce": "TMK 194 ve TBK 349 uyarınca aile konutu için eşin açık rızası olmadan fesih yapılamaz.",
+     "tbk_madde": 349,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 3,
+     "gerekce": "Konut kiralarında kiracı, sürenin bitiminden en az 15 gün önce bildirimde bulunmalıdır. 1 ay süre kiracı lehinedir.",
+     "tbk_madde": 369,
+     "karar": "gecerli"
+    },
+    {
+     "no": 4,
+     "gerekce": "Kira sözleşmesinin kurulması başka bir malın satın alınması şartına bağlanamaz, bu durum kiracının temel haklarını kısıtlar.",
+     "tbk_madde": 299,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 5,
+     "gerekce": "TBK 310 uyarınca kiralananın el değiştirmesi durumunda yeni malik sözleşmenin tarafı olur.",
+     "tbk_madde": 310,
+     "karar": "gecerli"
+    },
+    {
+     "no": 6,
+     "gerekce": "TBK 348 uyarınca fesih bildiriminin yazılı yapılması zorunludur.",
+     "tbk_madde": 348,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 7,
+     "gerekce": "Kiracı, kiralananın bakım ve onarımı için kiraya verenin inceleme yapmasına izin vermekle yükümlüdür.",
+     "tbk_madde": 319,
+     "karar": "gecerli"
+    },
+    {
+     "no": 8,
+     "gerekce": "Kiracının kusuru olmayan ayıplarda kiracı, kira bedelinde indirim veya onarım talep etme hakkına sahiptir.",
+     "tbk_madde": 307,
+     "karar": "gecersiz"
+    },
+    {
+     "no": 9,
+     "gerekce": "Kira bedelinin ödeme zamanı taraflarca serbestçe belirlenebilir.",
+     "tbk_madde": 313,
+     "karar": "gecerli"
+    },
+    {
+     "no": 10,
+     "gerekce": "TBK 352 uyarınca tahliye taahhüdü, kiralananın tesliminden sonra verilmelidir.",
+     "tbk_madde": 352,
+     "karar": "gecersiz"
+    }
+   ]
+  }
+ }
+}
