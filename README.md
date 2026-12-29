@@ -53,7 +53,7 @@ copy .env.example .env    # dosyanın içine kendi GEMINI_API_KEY anahtarını y
 | **v4** | **RAG** | **79** | **78** | **20** | **19** |
 | v5 | Zincir (denetim) | 79 | 78 | 20 | 19 |
 
-Ayrıntılar: [KiraKalkan_Rapor.pdf](KiraKalkan_Rapor.pdf) · Promptlar: [PROMPTLAR.md](PROMPTLAR.md)
+Ayrıntılar: [Rapor.pdf](Rapor.pdf) · Promptlar: [PROMPTLAR.md](PROMPTLAR.md)
 
 ## Proje yapısı
 ```
