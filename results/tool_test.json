@@ -1,0 +1,110 @@
+{
+ "ozet": {
+  "model": "gemini-3.1-flash-lite",
+  "aracsiz": "8/10",
+  "aracli": "10/10",
+  "arac_cagrilan": "10/10"
+ },
+ "satirlar": [
+  {
+   "kira": 17350,
+   "oran": 34.87,
+   "dogru": 23399.94,
+   "aracsiz": 23399.945,
+   "aracli": 23399.94,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": true,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 23475,
+   "oran": 41.13,
+   "dogru": 33130.27,
+   "aracsiz": 33130.2675,
+   "aracli": 33130.27,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": true,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 9860,
+   "oran": 28.64,
+   "dogru": 12683.9,
+   "aracsiz": 12683.904,
+   "aracli": 12683.9,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": true,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 31240,
+   "oran": 37.29,
+   "dogru": 42889.4,
+   "aracsiz": 42889.996,
+   "aracli": 42889.4,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": false,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 14725,
+   "oran": 52.51,
+   "dogru": 22457.1,
+   "aracsiz": 22457.1,
+   "aracli": 22457.1,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": true,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 46890,
+   "oran": 33.78,
+   "dogru": 62729.44,
+   "aracsiz": 62728.42,
+   "aracli": 62729.44,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": false,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 7415,
+   "oran": 61.36,
+   "dogru": 11964.84,
+   "aracsiz": 11964.84,
+   "aracli": 11964.84,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": true,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 28135,
+   "oran": 39.92,
+   "dogru": 39366.49,
+   "aracsiz": 39366.492,
+   "aracli": 39366.49,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": true,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 19985,
+   "oran": 44.47,
+   "dogru": 28872.33,
+   "aracsiz": 28872.33,
+   "aracli": 28872.33,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": true,
+   "aracli_dogru": true
+  },
+  {
+   "kira": 52760,
+   "oran": 30.19,
+   "dogru": 68688.24,
+   "aracsiz": 68688.244,
+   "aracli": 68688.24,
+   "arac_cagrildi": true,
+   "aracsiz_dogru": true,
+   "aracli_dogru": true
+  }
+ ]
+}

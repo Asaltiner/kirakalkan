@@ -8,6 +8,7 @@ from pathlib import Path
 
 from src.llm import MODEL, generate
 from src.prompts import SURUMLER
+from src.zincir import zincirli_analiz
 
 SATIR_BASI = re.compile(r"^[\s*#|>\-]*(?:madde\s*)?(\d{1,2})\s*[\).:|\-]", re.I | re.M)
 TBK_NO = re.compile(r"\b(29\d|3[0-7]\d)\b")
@@ -28,6 +29,9 @@ def coz(metin):
 
 def tahmin_al(surum, maddeler):
     """Modeli çağırır; (ham_cevap, tahminler) döndürür."""
+    if surum == "v5":   # Prompt Chaining: v4 analizi + ikinci çağrıda denetim
+        cevap = zincirli_analiz(maddeler)
+        return cevap.model_dump(), {m.no: (m.karar, m.tbk_madde) for m in cevap.maddeler}
     system, prompt, *sema = SURUMLER[surum](maddeler)
     if sema:   # Structured Output: cevap doğrudan nesne olarak gelir
         cevap = generate(prompt, system=system, schema=sema[0])

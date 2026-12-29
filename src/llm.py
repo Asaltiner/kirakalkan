@@ -24,11 +24,12 @@ def get_client():
     return _client
 
 
-def generate(prompt, system=None, schema=None, temperature=0):
+def generate(prompt, system=None, schema=None, temperature=0, tools=None):
     """schema verilirse Pydantic nesnesi, verilmezse düz metin döndürür."""
     config = types.GenerateContentConfig(
         system_instruction=system,
         temperature=temperature,
+        tools=tools,   # Tool Calling: Python fonksiyonlarını SDK otomatik çalıştırır
         response_mime_type="application/json" if schema else None,
         response_schema=schema,
     )
